@@ -1,0 +1,30 @@
+COMPANY OVERVIEW:
+Diligent Corp is a leading SaaS provider specializing in governance, risk, and compliance (GRC) solutions. 
+Founded in 2001, we serve over 25,000 organizations worldwide.
+Headquarters: New York, NY.
+
+REMOTE WORK POLICY (2025 UPDATE):
+- Employees are eligible for "Hybrid Flex" scheduling.
+- Mandatory Office Days: Tuesday and Thursday.
+- Work From Home (WFH): Monday, Wednesday, Friday.
+- Core working hours are 10:00 AM to 4:00 PM EST.
+- Equipment Stipend: All new hires receive $1,000 for home office setup.
+
+PROJECT JARVIS SPECIFICATIONS:
+- Objective: Build a self-hosted AI assistant for enterprise data retrieval.
+- Tech Stack: Python, Streamlit, LangChain, Pinecone, and LLaMA 3.
+- Key Deadline: The MVP must be completed within 40 minutes for the internal hackathon.
+- Security Protocol: All vector data must be stored in the us-east-1 region using Pinecone.
+
+IT SUPPORT CONTACTS:
+- For hardware issues: email hardware@diligent.com or call ext 404.
+- For software access: Open a ticket on Jira Service Desk (JSD-99).
+- Emergency Hotline: +1-800-555-0199 (Available 24/7).
+
+HOLIDAY CALENDAR 2025:
+- New Year's Day: Jan 1
+- Memorial Day: May 26
+- Independence Day: July 4
+- Labor Day: Sept 1
+- Thanksgiving: Nov 27-28
+- Winter Break: Dec 24-31
